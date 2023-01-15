@@ -181,10 +181,31 @@ g=Gravitational Acceleration
   =0.6*72.11702008
 
   =43.27021205N
+  
+
+ r=1.25cm
 
  T=F*r
 
-  =43.2702105*
+  =43.2702105*1.25
+
+  =54.08776313Ncm
+
+ T max=T*1.5
+
+     =54.08776313*1.5
+
+     =81.13164469
+
+  T max=81.13164469/9.8
+
+       =8.3 ~8kg-cm
+
+
+**Model Name**
+
+   RS-50 100 RPM High Torque Side Shaft DC Geared Motor.
+
 
 
 
