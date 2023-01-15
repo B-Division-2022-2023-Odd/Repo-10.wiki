@@ -16,3 +16,46 @@ r=Distance between the center of rotation and force point in m.
 
 F=Force in N.
 
+**Horizontal Force**
+
+F=u*m*g
+
+where
+
+m=mass of the object
+
+u=Coefficient of friction between two surfaces
+
+g=Gravitational Acceleration
+
+**Dimensions**
+
+1. Flip board (left and right)
+
+  height=0.01m
+
+  width=0.3m
+
+  length=1m
+
+  v1=(h*w*l)*2
+
+  =(0.01*0.3*1)*2
+
+  =0.006m^3
+
+2.Flip board (on top)
+
+  height=0.01m
+
+  width=0.3m
+
+  length=0.5m
+
+  v2=h*w*l
+
+    =0.01*0.3*0.5
+
+    =0.0015m^3
+
+
