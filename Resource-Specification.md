@@ -58,4 +58,86 @@ g=Gravitational Acceleration
 
     =0.0015m^3
 
+3.Flip board (fixed)
+
+  height=0.01m
+
+  width=0.3m
+
+  length=0.5m
+
+  v3=h*w*l
+
+    =0.01*0.3*0.5
+ 
+    =0.0015m^3
+
+4.Gear(pinion)
+
+  Radius=0.02m
+
+  Thickness=0.01m
+
+  v4=(4/3)*3.142*r*r*r
+
+    =(4/3)*3.142*0.02*0.02*0.02
+
+    =0.000033515m^3
+
+5.Rack
+
+  height=0.01m
+
+  width=0.5m
+
+  length=0.01m
+
+  v5=h*w*l
+
+    =0.01*0.5*0.01
+
+    =0.00005m^3
+
+6.Rods
+
+  Radius=0.01m
+
+  height=1.2m
+
+  v6=3.142*r*r*h
+
+    =3.142*0.01*0.01*1.2
+
+    =0.000377040m^3
+
+7.Despensing box
+
+  height=0.15m
+
+  length=0.6m
+
+  width=0.4m
+
+  v7=h*l*w
+
+    =0.15*0.6*0.4
+
+    =0.036m^3
+
+8.Control panel
+
+  height=0.19m
+
+  length=0.14m
+
+  width=0.1m
+
+  v8=h*l*w
+
+   =0.19*0.14*0.1
+
+   =0.00266m^3
+
+
+
 
