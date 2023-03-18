@@ -3,6 +3,19 @@ ASSIGN WEIGHTS TO THE OBJECTS
 |----|----|
 |Safety|-|
 |Ease of use|-|
+|Aesthetics|-|
+|Portability| _|
+|Cost|-|
+
+PUGH CHART FOR 4 ALTERNATIVE DESIGNS SHOWN IN THE FIGURES
+| Design Objectives| Weights | Design 1 | Design 2 | Design 3 | Design 4 |
+|-|-|-|-|-|-|
+|Safety |
+|Ease of use |
+| Aesthetics |
+| Portability |
+| Cost |
+|
 
 
 
