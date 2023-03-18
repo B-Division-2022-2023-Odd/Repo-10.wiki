@@ -1,3 +1,22 @@
+ASSIGN WEIGHTS TO THE OBJECTS
+| Objectives | Weights |
+|----|----|
+|Safety|-|
+|Ease of use|-|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 5.1 JUSTIFICATION FOR SCORE GIVEN
 ------
 
