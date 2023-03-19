@@ -59,3 +59,27 @@ PUGH CHART FOR 4 ALTERNATIVE DESIGNS SHOWN IN THE FIGURES
 
 5.5 INTERACTIONS BETWEEN CLUSTERS
 ----
+| TO SENCE THE CLOTH | Fold The Cloth | Indication | Dispensing Unit |
+|-|-|-|-|
+|Spatial | Yes | No | Yes |
+|Data | Yes |Yes | Yes |
+|Material |Yes | Yes | Yes |
+
+|FOLD THE CLOTH | Fold The Cloth | Indication | Dispensing Unit |
+|-|-|-|-|
+|Spatial | Yes | No | Yes |
+|Data | Yes |Yes | Yes |
+|Material |Yes | Yes | Yes |
+
+| INDICATION UNIT | Fold The Cloth | Indication | Dispensing Unit |
+|-|-|-|-|
+|Spatial | No | No | Yes |
+|Data | Yes |Yes | Yes |
+|Material |Yes | Yes | Yes |
+
+| DISPENSING UNIT  | Fold The Cloth | Indication | Dispensing Unit |
+|-|-|-|-|
+|Spatial | Yes | Yes | Yes |
+|Data | Yes |Yes | Yes |
+|Material |Yes | Yes | Yes |
+
